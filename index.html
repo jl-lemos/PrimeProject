@@ -16,6 +16,7 @@
         integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <style>
+        /* Fundo da página */
         body {
             background-attachment: fixed;
             background-color: rgb(52, 58, 64);
@@ -23,11 +24,23 @@
             background-position: center;
             background-repeat: repeat;
         }
+
+        /* Links do footer */
+        .my-links a {
+            text-decoration: none;
+            color: rgb(183, 183, 183);
+        }
+
+        .my-links a:hover {
+            color: white;
+        }
     </style>
     <title>PrimeProject</title>
 </head>
 
-<body>
+<body class="d-flex flex-column position-relative vh-100">
+
+    <a id="top"></a>
 
     <!-- NavBar do Bootstrap adaptada para o projeto -->
     <nav class="navbar navbar-expand-sm navbar-dark bg-dark fixed-top">
@@ -47,8 +60,7 @@
                         <a class="nav-link" href="content.html">Conteúdo</a>
                     </li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button"
-                            data-bs-toggle="dropdown">Sobre</a>
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Sobre</a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="site.html">O site</a></li>
                             <li><a class="dropdown-item" href="contact.html">Contatos</a></li>
@@ -66,46 +78,107 @@
         </div>
     </nav>
 
-    <main class="container mt-5 pt-3 pb-2 bg-white">
-        <h2>Título da Página</h2>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nihil numquam, perspiciatis rem enim facere
-            sequi odit
-            aperiam saepe nisi explicabo neque eos cum soluta beatae magnam! Eligendi in tenetur ullam.</p>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed eaque alias asperiores molestias expedita
-            deserunt labore, cumque, inventore impedit omnis velit praesentium doloremque animi. Repellendus
-            reiciendis magni veritatis provident consequuntur.</p>
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cum earum, numquam repudiandae dignissimos
-            ullam nemo sequi, nesciunt quae ratione adipisci, id voluptatibus necessitatibus omnis nobis? Similique
-            voluptates sunt qui omnis.</p>
+    <main class="container mt-5 pt-3 pb-2 bg-white flex-grow-1">
+
+        <!-- Adicione um "caroucel" aqui! -->
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- Indicators/dots -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+            </div>
+
+            <!-- The slideshow/carousel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/ani1.png" alt="Bonny dash" class="d-block" style="width:100%">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/ani2.png" alt="Bonny dash two" class="d-block" style="width:100%">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/ani3.png" alt="Bonny dash three" class="d-block" style="width:100%">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/ani4.png" alt="Bonny dash four" class="d-block" style="width:100%">
+                </div>
+
+                <!-- Left and right controls/icons -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+
+            <h1>Lâminas do Destino Sob a Lua</h1>
+            <h2> Gênero</h2>
+            <p>Ação • Fantasia Urbana • Cultivo • Drama</p>
+            <p>
+
+
+
+                Sinopse
+
+                Em uma cidade moderna erguida sobre ruínas de antigos clãs orientais, o passado nunca dorme. Quando
+                forças ancestrais despertam sob a lua, jovens marcados pelo destino são puxados para uma guerra
+                invisível entre mundos. Entre espadas, relâmpagos e pactos esquecidos, apenas quem aceitar o próprio
+                legado poderá sobreviver.
+
+                
+                Capítulo 1 — A Cicatriz Sob a Lua
+
+                A lua cheia iluminava o bairro antigo como um presságio silencioso. As lanternas tremulavam enquanto Jin
+                Kurogawa caminhava sozinho pela rua estreita, o rosto sério e a cicatriz ainda fresca escorrendo pelo
+                lado do olho esquerdo.
+
+                O som de passos ecoou atrás dele.
+
+                — Ele está aqui — murmurou uma voz entre as sombras.
+
+                Jin apertou o cabo da espada curta escondida sob o casaco. Em um piscar de olhos, guerreiros do antigo
+                Clã da Guarda surgiram, armados e determinados.
+
+                — Você carrega o selo do Décimo Dia — disse o líder. — Por isso deve morrer.
+
+                A lâmina de Jin cortou o ar. O choque das espadas quebrou o silêncio da noite. Quando tudo terminou, ele
+                ficou de pé, ofegante, enquanto os inimigos recuavam.
+
+                — Se o destino me quer morto… — disse ele, olhando para a lua — então terá que lutar comigo.</p>
+
     </main>
 
 
-    <footer>
-        <div class="container bg-dark text-light">
+    <footer class="bg-dark text-light">
+        <div class="container my-links">
             <div class="d-flex justify-content-around">
                 <div>
-                    <h4 class="m-0 p-2">Redes Sociais:</h4>
+                    <h5 class="m-0 p-2">Redes Sociais:</h5>
                     <ul>
-                        <li>Facebook</li>
-                        <li>Instagram</li>
-                        <li>Youtube</li>
-                        <li>GitHub</li>
+                        <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+                        <li><a href="https://instragram" target="_blank">Instagram</a></li>
+                        <li><a href="https://youtube.com" target="_blank">Youtube</a></li>
+                        <li><a href="https://github.com" target="_blank">GitHub</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="m-0 p-2">Links Rápidos:</h4>
+                    <h5 class="m-0 p-2">Links Rápidos:</h5>
                     <ul>
-                        <li>Sobre o site</li>
-                        <li>Faça Contato</li>
-                        <li>Privacidade</li>
-                        <li>Sobe Cookies</li>
+                        <li><a href="site.html">Sobre o site</a></li>
+                        <li><a href="contact.html">Faça Contato</a></li>
+                        <li><a href="privacy.html">Privacidade</a></li>
+                        <li><a href="cookies.html">Sobre Cookies</a></li>
                     </ul>
                 </div>
             </div>
             <div class="d-flex align-items-center justify-content-between text-center border-top border-secondary">
-                <div><i class="bi bi-house-fill fs-2"></i></div>
+                <div><a href="index.html"><i class="bi bi-house-fill fs-2"></i></a></div>
                 <div>&copy; 2026 Joca da Silva</div>
-                <div><i class="bi bi-arrow-up-circle-fill fs-2"></i></div>
+                <div><a href="#top"><i class="bi bi-arrow-up-circle-fill fs-2"></i></a></div>
             </div>
         </div>
     </footer>
